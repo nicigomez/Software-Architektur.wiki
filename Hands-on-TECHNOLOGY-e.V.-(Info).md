@@ -1,4 +1,4 @@
-### Unterstützung für die [[Hands on TECHNOLOGY e.V.|https://www.hands-on-technology.org/de/]]
+## Unterstützung für die [[Hands on TECHNOLOGY e.V.|https://www.hands-on-technology.org/de/]]
 
 ## Team-Mitglieder
 - Nicolas Lerch
@@ -12,10 +12,10 @@ Um auch Anwendungsnahes lernen zu ermöglichen nutzen wir Instrumente wie Forsch
 
 ## Marktanalyse
 
-### Ähnliche Produkte
+#### Ähnliche Produkte
 
-#### [[Mint Impuls|https://mint-impuls.de/mitmachen/]]
+##### [[Mint Impuls|https://mint-impuls.de/mitmachen/]]
 - Kurse für Kinder zum Einstieg in die Programmierung, Robotik mit _LEGO®_ und Tüftlertage
 
-#### [[Technik Begeistert e.V.|https://www.worldrobotolympiad.de/technik-begeistert-ev/kurz-und-kompakt-vision-aktivitaeten-robotergeschichte]]
+##### [[Technik Begeistert e.V.|https://www.worldrobotolympiad.de/technik-begeistert-ev/kurz-und-kompakt-vision-aktivitaeten-robotergeschichte]]
 - Roboter AG´s an Schulen, Durchführung von Workshops Schulung von Jugendlichen, Kindern im Bereich Softwareentwicklung, Teilnahme an Wettbewerben (Robotik)
