@@ -1,1 +1,1 @@
-Wir sind vier Studierende der _Hochschule München_ und unterstützen im Rahmen der Veranstaltung _Software-Architektur_ den gemeinnützigen Verein **HANDS on TECHNOLOGY e.V.**.
+Wir sind vier Studierende der _Hochschule München_ und wollen im Rahmen der Veranstaltung _Software-Architektur_ den gemeinnützigen Verein **HANDS on TECHNOLOGY e.V.** unterstützen!
